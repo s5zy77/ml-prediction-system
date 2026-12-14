@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDEs / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Generated artifacts (reproducible from the code)
+data/risk_dataset.csv
+models/*.joblib
+models/*.json
+reports/*.csv
+reports/*.json
+reports/*.txt
+
+!models/.gitkeep
+!reports/.gitkeep
